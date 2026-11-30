@@ -1,7 +1,7 @@
 # Vulgate v1.5 adjudication overrides
 
 Render-stage ATU-line overrides for residual cases the mechanical v1.5 binding
-fabric (`scripts/vulgate_generate.py`) cannot reach: judgment-residuals where
+fabric (`5-machinery/scripts/vulgate_generate.py`) cannot reach: judgment-residuals where
 the parse is structurally sound but the line-break needs editorial finesse.
 
 ## File
@@ -50,12 +50,12 @@ is a separate concern (textual-criticism, not colometry).
 For validators or raw-mechanical-measurement runs:
 
 ```
-VULGATE_BYPASS_OVERRIDES=1 python scripts/build_content.py
+VULGATE_BYPASS_OVERRIDES=1 python 5-machinery/scripts/build_content.py
 ```
 
 ## Architecture
 
-Overrides apply at the **render stage** inside `scripts/build_content.py`
+Overrides apply at the **render stage** inside `5-machinery/scripts/build_content.py`
 (post `vg.render(api, ln)`, pre Douay-Rheims interleave). The Vulgate generate
 pipeline returns TF-word-node dicts, not strings, so overrides cannot drop in
 at generate-stage the way BoFM's do. The render-stage injection is the

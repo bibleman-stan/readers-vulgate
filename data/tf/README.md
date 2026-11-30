@@ -5,9 +5,9 @@ gold UD_Latin-PROIEL dependency treebank (Jerome's Vulgate NT + classical Latin 
 in the same ecosystem format as BHSA (Hebrew) and the BoFM fabric — enabling cross-corpus
 structural comparison (the ATU-convergence thesis).
 
-Built by [`scripts/build_tf.py`](../../scripts/build_tf.py).
-Regenerate: `python scripts/build_tf.py` (from repo root).
-Validate: `python scripts/validate_tf.py 0.1`
+Built by [`5-machinery/scripts/build_tf.py`](../../5-machinery/scripts/build_tf.py).
+Regenerate: `python 5-machinery/scripts/build_tf.py` (from repo root).
+Validate: `python 5-machinery/scripts/validate_tf.py 0.1`
 
 ## Load
 

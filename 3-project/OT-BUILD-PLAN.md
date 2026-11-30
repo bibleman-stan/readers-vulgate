@@ -37,7 +37,7 @@ beyond the raw text.
 3. **Provenance + register-audit:** `syn_source` per token (stanza-latin / proiel-tuned, distinct from the
    NT's `proiel-gold`); hand-audit a gold OT slice (Genesis 1 / a Psalm) — no gold OT exists, so this is the
    GIGO gate before trusting the parse into the fabric (§8). Expected to pass easily (Jerome→Jerome).
-4. **Serialize → TF:** REUSE `readers-vulgate/scripts/build_tf.py` (already §9-hardened: NFC, is_root, head
+4. **Serialize → TF:** REUSE `readers-vulgate/5-machinery/scripts/build_tf.py` (already §9-hardened: NFC, is_root, head
    edge, canonical upos/udrel, provenance, validation). The OT **extends the same Vulgate TF** — feed OT
    CoNLL-U with the `BOOK_CHAPTER.VERSE` ref scheme; OT books merge alongside the NT.
 5. **Validate** (round-trip + edge-integrity), then sense-line (ATU) when the Vulgate reader is built.
