@@ -5,6 +5,8 @@ drop, or duplicate a word. Prints any mismatch."""
 import re
 from collections import defaultdict
 import vulgate_generate as vg
+import sys
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 api = vg.load_api()
 F, L, T = api.F, api.L, api.T

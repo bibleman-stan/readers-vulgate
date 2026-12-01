@@ -6,6 +6,8 @@ import glob
 import os
 import re
 import subprocess
+import sys
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8", errors="replace")
 
 REPO = "C:/Users/bibleman/repos/readers-vulgate"
 os.chdir(REPO)
