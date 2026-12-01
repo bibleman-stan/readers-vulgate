@@ -4,10 +4,7 @@
 off to a user-home orchestrator at `C:\Users\bibleman\`; that orchestrator was
 retired in the 2026-06-28 repo-autonomy reorganization and no longer exists.)
 
-**STATUS: substrate-assembly phase. NO ATU/sense-line work until the Latin textual fabric
-reaches parity** (see `README.md` + `~/repos/atu-method/3-implementation/substrate.md` — the Textual Fabric Doctrine). Fabric first.
-
-> **What is actually deployed (verified 2026-11-30 — the status line above is kept verbatim, but it predates the deploy):** vulgate-reader.com is **live with v1.5 ATU lines for the New Testament** on gold syntax (UD_Latin-PROIEL) — site built `ef48066` (2026-05-28), first calibration overrides `9b8d9b6` (2026-06-03, Matthew, 7 survivors). The OT is not built (no gold substrate — parked). Whether the status line or the deploy is the intended state is Stan's call; see `atu-method/2-evidence/deployment-status.md`.
+**STATUS: FROZEN as deployed** (Stan, 2026-12-01, atu-method m59: *"freeze them as deployed"*). vulgate-reader.com keeps serving; development stops. The site is **live with v1.5 ATU lines for the New Testament** on gold syntax (UD_Latin-PROIEL) — site built `ef48066` (2026-05-28), first calibration overrides `9b8d9b6` (2026-06-03, Matthew, 7 survivors). The OT is not built (no gold substrate — parked). Unfreezing is a new decision. Live state: `atu-method/2-evidence/deployment-status.md`. *(Superseded status line, kept for the record: "substrate-assembly phase. NO ATU/sense-line work until the Latin textual fabric reaches parity".)*
 
 **Substrate ACQUIRED 2026-05-27:** `UD_Latin-PROIEL` = **gold dependency treebank for the entire Vulgate NT** (all 27 books, Jerome's Vulgate, 11,784 sentences) — local at `readers-vulgate/private/substrate/` (this repo's gitignored folder — relocated 2026-05-27 from the shared `biblical-corpora/` container, "each project gets its intuitive data"). Plus Perseus-AGDT Revelation (2nd gold layer), LASLA/ITTB/LLCT (parser diversity). Vulgate-OT: no gold treebank exists (NT-first confirmed). Full inventory: `3-project/SUBSTRATE-INVENTORY.md`.
 
